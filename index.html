@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - সহজ চিকিৎসা কেন্দ্র</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Atma:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Atma', cursive;
+            background-color: #f7fafc;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#3b82f6',
+                        'secondary-green': '#10b981',
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="flex items-center justify-center min-h-screen">
+    <div class="w-full max-w-md bg-white p-8 rounded-xl shadow-2xl transition duration-500 transform hover:shadow-primary-blue/40">
+        <div class="text-center mb-8">
+            <a href="index.html" class="text-4xl text-secondary-green mb-4 inline-block transform hover:scale-110 transition duration-300">❤️</a>
+            <h2 class="text-3xl font-bold text-gray-900">Sign in</h2>
+            <p class="text-gray-500">আপনার অ্যাকাউন্টে প্রবেশ করুন</p>
+        </div>
+        <form class="space-y-6">
+            <div>
+                <label for="email" class="block text-sm font-medium text-gray-700">ইমেইল</label>
+                <input type="email" id="email" name="email" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-primary-blue focus:border-primary-blue transition duration-300">
+            </div>
+            <div>
+                <label for="password" class="block text-sm font-medium text-gray-700">পাসওয়ার্ড</label>
+                <input type="password" id="password" name="password" required class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:ring-primary-blue focus:border-primary-blue transition duration-300">
+            </div>
+            <button type="submit" class="w-full py-3 bg-primary-blue text-white font-semibold rounded-lg shadow-md hover:bg-blue-600 transition duration-300 ease-in-out transform hover:scale-[1.01] active:scale-95">
+                Sign In
+            </button>
+        </form>
+        <p class="mt-6 text-center text-sm text-gray-600">
+            কোন অ্যাকাউন্ট নেই?
+            <a href="signup.html" class="font-medium text-secondary-green hover:text-emerald-600 hover:underline transition duration-300">
+                Sign Up করুন
+            </a>
+        </p>
+    </div>
+</body>
+</html>
